@@ -10,7 +10,7 @@
 
 ### 🚀 About Me
 
-Undegraduate who hates coding so automatically prefers vibe-coding...peace over reality with my coffee beside...!
+Undegraduate who likes exploring new stuff...peace over reality with my coffee beside...!
 
 🔭 &nbsp;I'm currently working on **a CV project**  
 🌱 &nbsp;I'm currently learning **Agents**    
