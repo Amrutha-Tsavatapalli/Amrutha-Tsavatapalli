@@ -12,12 +12,11 @@
 
 Undegraduate who hates coding so automatically prefers vibe-coding...peace over reality with my coffee beside...!
 
-🔭 &nbsp;I'm currently working on **a real-time project on biological species**  
-🌱 &nbsp;I'm currently learning **Agents**  
-🤔 &nbsp;I'm looking for help with **my mental state**  
+🔭 &nbsp;I'm currently working on **a CV project**  
+🌱 &nbsp;I'm currently learning **Agents**    
 💬 &nbsp;Ask me about **nothing**  
 😄 &nbsp;Pronouns: **she/her**  
-⚡ &nbsp;Fun fact: **I hate debugging**
+⚡ &nbsp;Fun fact: **I loveee vibe coding**
 
 ### 🛠️ Tech Stack
 
